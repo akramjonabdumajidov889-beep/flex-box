@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header section -->
+     <header class="main-header">
+        <h1 class="portfolio-heading">My HTML web page</h1>
+        <p class="portfolio-text">
+This page is made with HTML and CSS.</p>
+        <nav class="navbar">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+     </header>
+     <!-- /Header section -->
+
+     <!-- Main section -->
+      <main class="main-sections">
+        <!-- About section -->
+        <section id="about" class="main-section">
+            <h2 class="main-headings">About me</h2>
+            <p>!Hello, my name is <b>Akram</b></p>
+            <p>I am <i>learning Frontend</i> programming</p>
+            <img class="portfolio__img" src="my_photo.jpg" alt="profile__rasm">
+        </section>
+        <!-- /About section -->
+
+        <!-- Skilss section -->
+         <section id="skills" class="main-section">
+            <h2 class="main-headings">Skills</h2>
+            <b>Unordered lists:</b>
+            <!-- Lists section -->
+             <ul class="main__lists">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+             </ul>
+             <b>Ordered lists:</b>
+             <ol class="main__lists">
+                <li>Basics of HTML</li>
+                <li>CSS design</li>
+                <li>JavaScript logic</li>
+             </ol>
+             <!-- /Lists section -->
+         </section>
+         <!-- /Skills section -->
+
+         <!-- Tables section -->
+          <section class="main-section">
+            <h2 class="main-headings">Lesson schedule</h2>
+            <table>
+                <tbody>
+                    <tr>
+                        <th>Day</th>
+                        <th>Topic</th>
+                        <th>Hours</th>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>CSS flex-box</td>
+                        <td>2 hours</td>
+                    </tr>
+                </tbody>
+            </table>
+          </section>
+          <!-- /Tables section -->
+
+          <!-- Contact section -->
+           <section id="contact" class="main-section">
+            <h2 class="main-headings">Contact</h2>
+            <form>
+                <label>Your name</label><br>
+                <input type="text" placeholder="Enter your name"><br><br>
+                <label>Email</label><br>
+                <input type="email" placeholder="Enter your email"><br><br>
+                <label>Message</label><br>
+                <textarea rows="10" cols="30"></textarea><br><br>
+                <button type="submit" class="main-btn">Login</button>
+            </form>
+           </section>
+           <!-- /Contact section -->
+
+           <!-- Media section -->
+            <section class="main-section">
+                <h2 class="main-headings">Audio & Video</h2>
+                <video controls>
+                <source src="video.mp4" type="video/mp4">
+                Brzuzeringiz bu videoni yuklay olmaydi
+            </video><br><br>
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+                Brauzeringiz bu videoni yuklay olmaydi
+            </audio>
+            </section>
+            <!-- /Media section -->
+      </main>
+      <!-- /Main section -->
+
+      <!-- Footer section -->
+       <footer class="main-footer">
+        <p>
+            © 2025 HTML & CSS My Portfolio
+        </p>
+        <p>
+            <a href="https://youtube.com">You tube</a>
+            <a href="https://google.com">Google</a>
+        </p>
+       </footer>
+</body>
+</html>
